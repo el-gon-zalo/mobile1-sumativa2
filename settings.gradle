@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "LaTiendita"
+
+// Estructura modular
+include ':app'     // Punto de entrada (MainActivity)
+include ':ui'      // Pantallas Jetpack Compose + ViewModel
+include ':data'    // Cliente, Producto, Pedido, costos y catálogo
+include ':utils'   // Validaciones, manejo de errores, helpers
